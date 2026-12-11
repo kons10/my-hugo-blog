@@ -3,6 +3,7 @@ title: "CHINPORI BOKKI 歌詞文字起こし"
 date: 2026-11-03T01:59:00Z
 tags: ['歌詞', '淫夢', '文字起こし', 'ジュパイダム', 'ネット文化']
 draft: false
+image: "2026年11月03日.webp"
 categories:
   - "音楽"
   - "歌詞"

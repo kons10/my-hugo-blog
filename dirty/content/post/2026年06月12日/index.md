@@ -4,6 +4,7 @@ date: 2026-06-12T09:10:36Z
 gist_id: "890eff2649b4d8831e896d2630506abd"
 tags: ['gist', 'chromium', 'brave', '軽量化', 'md']
 draft: false
+image: "2026年06月12日.webp"
 categories:
   - "Web・ブラウザ"
 ---

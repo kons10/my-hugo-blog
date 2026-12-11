@@ -3,6 +3,7 @@ title: "ジュパイダムと「視点の革命」――『CHINPORI BOKKI』に�
 date: 2026-11-27T10:43:00+09:00
 tags: ["淫夢", "ジュパイダム", "歌詞", "ネット文化"]
 draft: false
+image: "2026年11月27日.webp"
 categories:
   - "音楽"
   - "誰得論"
